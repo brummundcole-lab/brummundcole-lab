@@ -8,7 +8,7 @@ GTM engineer and sales leader. I build the signal, enrichment and AI agent syste
 
 ## Projects
 
-- [gtm-sample-data](https://github.com/YOUR-USERNAME/gtm-sample-data): a synthetic B2B GTM dataset for testing GTM systems
+- [gtm-sample-data](https://github.com/brummundcole-lab/gtm-sample-data): a synthetic B2B GTM dataset for testing GTM systems
 
 ## Find me
 
